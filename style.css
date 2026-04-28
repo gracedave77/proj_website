@@ -1,0 +1,168 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial;
+}
+
+.navbar span {
+    font-family: "Alike Angular", serif;
+}
+
+.navbar a {
+    font-family: "Alike Angular", serif;
+}
+
+body {
+    background: #eee;
+}
+
+body {
+    background: #eee;
+}
+
+/* NAVBAR */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #ddd;
+    padding: 0px 40px;
+}
+
+@media (max-width: 768px) {
+    nav a {
+        flex-direction: column;
+    }
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-weight: bold;
+}
+
+.logo img {
+    width: 90px;
+}
+
+nav a {
+    margin: 0 15px;
+    text-decoration: none;
+    color: black;
+}
+/* HERO */
+.hero img {
+    width: 100%;
+    height: 800px;
+    object-fit: cover;
+}
+@media (max-width: 768px) {
+    .hero img {
+        height: 400px;
+    }
+}
+
+/* SECTIONS */
+.section {
+    padding: 40px;
+    text-align: start;
+    align-items: center;
+}
+
+.section h2 {
+    font-size: 40px;
+    margin: 0 auto 30px;
+    text-align: center;
+}
+
+/* CARDS */
+.cards {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.custom-card {
+    width: 261px;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+.custom-card img {
+    border-radius: 10px;
+    display: block;
+    width: 100%;
+}
+.carousel-inner img {
+    height: 217px;
+    object-fit: cover;
+}
+
+.card-body {
+    padding: 12px;
+}
+
+.card-body h5 {
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.card-body p {
+    font-size: 14px;
+}
+
+/* HORIZONTAL SCROLL */
+.scroll-container {
+    display: flex;
+    gap: 20px;
+    overflow-x: 15scroll;
+    padding: 10px;
+}
+
+
+
+/* SHOW MORE */
+.show-more {
+    width:261px ;
+    border-radius: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+/* FOOTER */
+.footer {
+    display: flex;
+    justify-content: space-around;
+    background: #3b3bbd;
+    color: white;
+    padding: 30px;
+}
+@media (max-width: 768px) {
+    .footer {
+        flex-direction: row;
+        gap: 20px;
+    }
+}
+
+@media (max-width: 500px) {
+    .footer {
+        flex-direction: column;
+        gap: 20px;
+    }
+}
+.footer h4 {
+    margin: 0;
+}
+.footer-bottom {
+    color: rgb(255, 255, 255);
+    text-align: center;
+    font-size: 18px;
+    background: #3b3bbd;
+    padding-bottom: 10px;
+}
